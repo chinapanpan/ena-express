@@ -1,0 +1,23 @@
+# 本地配置与运行时状态（可能含账号/资源 ID，禁止入库）
+config.env
+state/
+logs/
+results/
+*.log
+
+# 密钥与凭证（本 Demo 不使用 SSH 密钥，此处为防御性忽略）
+*.pem
+*.key
+*_rsa
+credentials
+.aws/
+
+# 内部规划文件（含真实账号/环境信息，不入库）
+task_plan.md
+findings.md
+progress.md
+
+# 系统/编辑器
+.DS_Store
+*.swp
+*~
